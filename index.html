@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SORPA RESTAURANT</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="home">
+    <nav class="navbar">
+      <div class="logo">SORPA<span>RESTAURANT</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#reservation">Бронирование</a></li>
+        <li><a href="#delivery">Доставка</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>SORPA RESTAURANT</h1>
+        <p>Изысканная кухня в уютной атмосфере</p>
+        <div class="hero-buttons">
+          <a href="#reservation" class="btn btn-primary">Забронировать столик</a>
+          <a href="#menu" class="btn btn-outline">Смотреть меню</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>О нашем ресторане</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Интерьер ресторана" />
+        </div>
+        <div class="about-text">
+          <h3>Добро пожаловать в Sorpa</h3>
+          <p>Мы предлагаем уникальное сочетание традиционной казахской кухни и современных кулинарных тенденций. Каждое блюдо — это произведение искусства, приготовленное из свежих и натуральных ингредиентов нашими талантливыми шеф-поварами.</p>
+          <p>Наш ресторан — это место, где тёплая атмосфера встречается с изысканным вкусом. Приходите и убедитесь сами!</p>
+          <div class="about-features">
+            <div class="feature">
+              <div class="feature-icon">🍽️</div>
+              <span>Авторская кухня</span>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🌿</div>
+              <span>Свежие продукты</span>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎵</div>
+              <span>Живая музыка</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>Наше Меню</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Откройте для себя лучшие блюда нашей кухни</p>
+      </div>
+
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="main">Основные</button>
+        <button class="filter-btn" data-filter="soup">Супы</button>
+        <button class="filter-btn" data-filter="dessert">Десерты</button>
+        <button class="filter-btn" data-filter="drink">Напитки</button>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Item 1 -->
+        <div class="menu-card" data-category="main">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400" alt="Бешбармак" />
+            <div class="menu-card-badge">Хит</div>
+          </div>
+          <div class="menu-card-content">
+            <h4>Бешбармак</h4>
+            <p>Традиционное казахское блюдо из отварного мяса и теста с ароматным бульоном</p>
+            <div class="menu-card-footer">
+              <span class="price">4 500 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-card" data-category="main">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400" alt="Корейка ягнёнка" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Корейка ягнёнка</h4>
+            <p>Нежная корейка ягнёнка, приготовленная на гриле с травами и специями</p>
+            <div class="menu-card-footer">
+              <span class="price">6 800 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-card" data-category="soup">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400" alt="Лагман" />
+            <div class="menu-card-badge">Новинка</div>
+          </div>
+          <div class="menu-card-content">
+            <h4>Лагман</h4>
+            <p>Густой наваристый суп с домашней лапшой, овощами и говядиной</p>
+            <div class="menu-card-footer">
+              <span class="price">3 200 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="menu-card" data-category="main">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400" alt="Филе-миньон" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Филе-миньон</h4>
+            <p>Изысканное филе-миньон средней прожарки с соусом из красного вина</p>
+            <div class="menu-card-footer">
+              <span class="price">8 500 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="menu-card" data-category="soup">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400" alt="Шурпа" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Шурпа</h4>
+            <p>Ароматный бульон с крупными кусками баранины и овощами</p>
+            <div class="menu-card-footer">
+              <span class="price">3 000 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400" alt="Чизкейк" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Чизкейк</h4>
+            <p>Нежный чизкейк с ягодным соусом и свежими ягодами</p>
+            <div class="menu-card-footer">
+              <span class="price">2 500 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400" alt="Тирамису" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Тирамису</h4>
+            <p>Классический итальянский десерт с маскарпоне и кофейной пропиткой</p>
+            <div class="menu-card-footer">
+              <span class="price">2 800 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="menu-card" data-category="drink">
+          <div class="menu-card-image">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Чай с травами" />
+          </div>
+          <div class="menu-card-content">
+            <h4>Авторский чай</h4>
+            <p>Фирменный чай с горными травами, мёдом и лимоном</p>
+            <div class="menu-card-footer">
+              <span class="price">1 200 ₸</span>
+              <button class="btn-small">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-overlay"></div>
+    <div class="container">
+      <div class="section-header light">
+        <h2>Забронировать столик</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Зарезервируйте столик и проведите незабываемый вечер</p>
+      </div>
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" placeholder="Введите ваше имя" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Дата</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Время</label>
+            <input type="time" id="time" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guests">Количество гостей</label>
+            <select id="guests" required>
+              <option value="">Выберите</option>
+              <option value="1">1 гость</option>
+              <option value="2">2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+              <option value="5">5 гостей</option>
+              <option value="6">6 гостей</option>
+              <option value="7+">7+ гостей</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wishes">Пожелания</label>
+            <input type="text" id="wishes" placeholder="Особые пожелания" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Забронировать</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="delivery" id="delivery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Доставка</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Наслаждайтесь нашими блюдами, не выходя из дома</p>
+      </div>
+      <div class="delivery-grid">
+        <div class="delivery-card">
+          <div class="delivery-icon">📋</div>
+          <h4>Выберите блюда</h4>
+          <p>Ознакомьтесь с нашим меню и выберите понравившиеся блюда</p>
+        </div>
+        <div class="delivery-card">
+          <div class="delivery-icon">📞</div>
+          <h4>Оформите заказ</h4>
+          <p>Позвоните нам по номеру <strong>+7 701 969 10 10</strong> или оставьте заявку на сайте</p>
+        </div>
+        <div class="delivery-card">
+          <div class="delivery-icon">🚗</div>
+          <h4>Быстрая доставка</h4>
+          <p>Доставим ваш заказ в течение 60 минут в горячем виде</p>
+        </div>
+        <div class="delivery-card">
+          <div class="delivery-icon">😋</div>
+          <h4>Наслаждайтесь</h4>
+          <p>Получите удовольствие от изысканных блюд в уюте вашего дома</p>
+        </div>
+      </div>
+
+      <div class="delivery-form-wrapper">
+        <h3>Заказать доставку</h3>
+        <form class="delivery-form" id="deliveryForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="delName">Ваше имя</label>
+              <input type="text" id="delName" placeholder="Имя" required />
+            </div>
+            <div class="form-group">
+              <label for="delPhone">Телефон</label>
+              <input type="tel" id="delPhone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="delAddress">Адрес доставки</label>
+            <input type="text" id="delAddress" placeholder="Укажите адрес доставки" required />
+          </div>
+          <div class="form-group">
+            <label for="delComment">Комментарий к заказу</label>
+            <textarea id="delComment" rows="3" placeholder="Перечислите блюда и укажите пожелания"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Заказать доставку</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Контакты</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Адрес</h4>
+              <p>Микрорайон Шугыла, 340/35 к15а</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Телефон</h4>
+              <p><a href="tel:+77019691010">+7 701 969 10 10</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Время работы</h4>
+              <p>Пн–Вс: 10:00 — 23:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@sorpa.kz">info@sorpa.kz</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps?q=Микрорайон+Шугыла+340/35&output=embed"
+            width="100%"
+            height="350"
+            style="border:0; border-radius: 12px;"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo">SORPA<span>RESTAURANT</span></div>
+          <p>Изысканная кухня в уютной атмосфере. Мы ждём вас каждый день!</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#reservation">Бронирование</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <p>Микрорайон Шугыла, 340/35 к15а</p>
+          <p><a href="tel:+77019691010">+7 701 969 10 10</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Социальные сети</h4>
+          <div class="social-links">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Sorpa Restaurant. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-icon">✅</div>
+      <h3 id="modalTitle">Успешно!</h3>
+      <p id="modalMessage">Ваша заявка принята. Мы свяжемся с вами в ближайшее время.</p>
+      <button class="btn btn-primary" id="modalBtn">Хорошо</button>
+    </div>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
